@@ -1,0 +1,12 @@
+{
+  "name": "notaarryan",
+  "description": "Claude Code plugins by Aryan Parmar",
+  "owner": { "name": "Aryan Parmar", "url": "https://github.com/notaarryan" },
+  "plugins": [
+    {
+      "name": "codebase-setup",
+      "source": "./",
+      "description": "Onboarding guide with architecture diagrams, plus formatter, linter and a self-correcting lint hook."
+    }
+  ]
+}

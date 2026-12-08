@@ -1,0 +1,9 @@
+{
+  "name": "codebase-setup",
+  "version": "1.0.0",
+  "description": "Get productive in any codebase: an onboarding guide with architecture diagrams, plus a formatter, linter and self-correcting lint hook.",
+  "author": { "name": "Aryan Parmar", "url": "https://github.com/notaarryan" },
+  "repository": "https://github.com/notaarryan/codebase-setup",
+  "license": "MIT",
+  "keywords": ["onboarding", "linting", "formatting", "hooks", "mermaid"]
+}
