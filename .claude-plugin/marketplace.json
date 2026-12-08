@@ -1,12 +1,23 @@
 {
   "name": "notaarryan",
   "description": "Claude Code plugins by Aryan Parmar",
-  "owner": { "name": "Aryan Parmar", "url": "https://github.com/notaarryan" },
+  "owner": {
+    "name": "Aryan Parmar",
+    "url": "https://github.com/notaarryan"
+  },
   "plugins": [
     {
       "name": "codebase-setup",
       "source": "./",
       "description": "Onboarding guide with architecture diagrams, plus formatter, linter and a self-correcting lint hook."
+    },
+    {
+      "name": "subagent-designer",
+      "source": {
+        "source": "github",
+        "repo": "notaarryan/subagent-designer"
+      },
+      "description": "Create, edit and audit Claude Code subagents with safe defaults."
     }
   ]
 }
